@@ -1,0 +1,26 @@
+
+form{
+    background: rgb(192, 184, 184);
+    width: 20%;
+    margin:auto;
+    border: solid;
+    padding: 30px;
+}
+input{
+    padding: 5px;
+    margin: auto;
+    position:center;
+
+}
+h3{
+    color: rgb(244, 10, 10);
+}
+
+button{
+  
+   height: 46px;
+    color: aliceblue;
+    padding: 6px;
+    width: 40%;
+    background: rgb(10, 207, 10);
+}
